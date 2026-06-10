@@ -1,0 +1,13 @@
+[Unit]
+Description=ActivityWatch
+After=network.target
+
+[Service]
+Type=simple
+# Adjust the path to where aw-qt is installed if necessary
+ExecStart=/usr/bin/aw-qt --no-gui
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
+

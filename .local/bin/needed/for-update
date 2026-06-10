@@ -1,0 +1,19 @@
+#!/bin/sh
+
+
+printf '#!/bin/sh\n\ndate "+              %%I-%%M-%%S             "\n' > /home/tasnuva/.local/bin/statusbar/sb-update; kill -36 $(pidof dwmblocks)
+
+# Note
+# start=$(date +%s); while true; do time="$(( $(date +%s) - $start ))"; printf '%s\r' "$(date -u -d "@$time" +%H:%M:%S)"; sleep 1; done
+
+#
+#
+#
+#
+#
+# 
+# script_content='#!/bin/sh
+
+# start=$(date +%s); while true; do time="$(( $(date +%s) - $start ))"; printf '\''%s\r'\'' "$(date -u -d "@$time" +%H:%M:%S)"; sleep 1; done'
+
+# printf "%s\n" "$script_content" > /home/tasnuva/.local/bin/statusbar/sb-update; kill -36 $(pidof dwmblocks)

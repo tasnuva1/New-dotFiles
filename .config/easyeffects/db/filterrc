@@ -1,0 +1,6 @@
+[soe][Filter#0]
+bypass=true
+frequency=3000
+gain=-0.18
+inputGain=5.8
+outputGain=0.2

@@ -1,0 +1,10 @@
+#!/bin/bash
+# 1. Save the ID of the current window
+PREV_WINDOW=$(xdotool getwindowfocus)
+
+# 2. Force direct X11 focus on Chrome (bypassing dwm's rules)
+xdotool windowfocus --sync 27262980
+xdotool key "ctrl+r"
+
+# 3. Force focus back to your original window
+xdotool windowfocus "$PREV_WINDOW"

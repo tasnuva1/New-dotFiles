@@ -1,0 +1,13 @@
+[StreamInputs]
+inputDevice=bluez_input.5B:AC:7B:CF:2E:6B
+
+[StreamOutputs]
+linkToVirtualSource=true
+outputDevice=bluez_output.5B_AC_7B_CF_2E_6B.1
+plugins=rnnoise#0,filter#0
+visiblePage=pluginsPage
+visiblePlugin=filter#0
+
+[Window]
+height=1044
+width=1914

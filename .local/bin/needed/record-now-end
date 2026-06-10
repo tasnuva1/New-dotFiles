@@ -1,0 +1,13 @@
+#!/bin/bash
+
+sleep 0.5
+xdotool key super+v
+sleep 0.5
+xdotool key super+j
+sleep 0.5
+xdotool key ctrl+c
+sleep 0.5
+xdotool key super+q
+xdotool key super+c
+sleep 0.5
+xdotool key super+v

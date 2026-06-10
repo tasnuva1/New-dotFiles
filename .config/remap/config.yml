@@ -1,0 +1,5 @@
+modmap:
+  - name: Fn-F7 to Space
+    remap:
+      # Replace KEY_F7_OR_MULTIMEDIA with the name found in step 1
+      KEY_F7_OR_MULTIMEDIA: space

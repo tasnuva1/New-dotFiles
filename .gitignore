@@ -1,0 +1,82 @@
+# 1. Ignore everything at root level (files AND folders)
+/*
+
+# 2. Always keep .gitignore
+!.gitignore
+
+# 3. Root-level files
+!.bash_profile
+!.bashrc
+!.profile
+!.tmux.conf
+!.Xmodmap
+!.zprofile
+!4.jpg
+!20260510_040220.md
+!20260516.md
+!activity_log.txt
+!highlights-2.md
+!script
+!thought.md
+!to-do.md
+!x.md
+
+# 4. Allow .config folder, then block its contents, then selectively allow
+!.config/
+.config/*
+!.config/alacritty/
+!.config/calcurse/
+!.config/autostart/
+!.config/easyeffects/
+!.config/lazygit/
+!.config/fontconfig/
+!.config/helix/
+!.config/lf/
+!.config/mpv/
+!.config/x11/
+!.config/yay/
+!.config/zathura/
+!.config/zsh/
+!.config/newsboat/
+!.config/nsxiv/
+!.config/nvim/
+!.config/redshift/
+!.config/shell/
+!.config/remap/
+!.config/systemd/
+!.config/temp/
+!.config/wget/
+!.config/xournalpp/
+
+# Allow all contents of each .config subfolder
+!.config/alacritty/**
+!.config/calcurse/**
+!.config/autostart/**
+!.config/easyeffects/**
+!.config/lazygit/**
+!.config/fontconfig/**
+!.config/helix/**
+!.config/lf/**
+!.config/mpv/**
+!.config/x11/**
+!.config/yay/**
+!.config/zathura/**
+!.config/zsh/**
+!.config/newsboat/**
+!.config/nsxiv/**
+!.config/nvim/**
+!.config/redshift/**
+!.config/shell/**
+!.config/remap/**
+!.config/systemd/**
+!.config/temp/**
+!.config/wget/**
+!.config/xournalpp/**
+
+# 5. Allow .local folder, then selectively allow subfolders
+!.local/
+.local/*
+!.local/bin/
+!.local/bin/**
+!.local/1 main-suckless-software/
+!.local/1 main-suckless-software/**

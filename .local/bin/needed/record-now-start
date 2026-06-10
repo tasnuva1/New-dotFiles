@@ -1,0 +1,9 @@
+#!/bin/bash
+
+sleep 0.5
+xdotool key super+v
+xdotool key super+j
+xdotool key ctrl+l
+xdotool type "v"
+xdotool key Return
+xdotool key super+v
